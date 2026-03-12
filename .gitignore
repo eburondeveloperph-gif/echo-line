@@ -1,0 +1,15 @@
+# Secrets
+**/.env
+**/.env.local
+
+# JavaScript build artifacts
+**/node_modules/
+**/.next/
+**/dist/
+
+# Flutter and Dart artifacts
+**/.dart_tool/
+**/build/
+
+# OS files
+**/.DS_Store
